@@ -1,0 +1,18 @@
+server:
+  port: 8081
+
+spring:
+  application:
+    name: ms-spring-webflux-nosql
+  data:
+    mongodb:
+      database: 15_kevin_huaman
+      uri: mongodb+srv://Kevin:m0ng012_db08d4t4@cluster0.fgnuqgg.mongodb.net/?appName=Cluster0
+
+springdoc:
+  api-docs:
+    enabled: true
+    path: /api-docs
+  swagger-ui:
+    enabled: true
+    path: /swagger-ui.html

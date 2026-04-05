@@ -9,6 +9,16 @@ spring:
       database: 15_kevin_huaman
       uri: mongodb+srv://Kevin:m0ng012_db08d4t4@cluster0.fgnuqgg.mongodb.net/?appName=Cluster0
 
+api:
+  flux-ia:
+    url: "https://ai-text-to-image-generator-flux-free-api.p.rapidapi.com/aaaaaaaaaaaaaaaaaiimagegenerator/quick.php"
+    host: "ai-text-to-image-generator-flux-free-api.p.rapidapi.com"
+    key: "ff335cc189mshfd22f6e5aab9e96p18a2d4jsnbf0004badbcf"
+  chat-gpt:
+    url: "https://chatgpt-42.p.rapidapi.com/conversationgpt4-2"
+    host: "chatgpt-42.p.rapidapi.com"
+    key: "ff335cc189mshfd22f6e5aab9e96p18a2d4jsnbf0004badbcf"
+
 springdoc:
   api-docs:
     enabled: true
